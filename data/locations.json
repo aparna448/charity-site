@@ -1,0 +1,353 @@
+[
+ {
+  "slug": "vijayawada",
+  "name_en": "Vijayawada",
+  "name_te": "విజయవాడ",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 16.5062,
+  "lng": 80.648
+ },
+ {
+  "slug": "visakhapatnam",
+  "name_en": "Visakhapatnam",
+  "name_te": "విశాఖపట్నం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 17.6868,
+  "lng": 83.2185
+ },
+ {
+  "slug": "guntur",
+  "name_en": "Guntur",
+  "name_te": "గుంటూరు",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 16.3067,
+  "lng": 80.4365
+ },
+ {
+  "slug": "tirupati",
+  "name_en": "Tirupati",
+  "name_te": "తిరుపతి",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 13.6288,
+  "lng": 79.4192
+ },
+ {
+  "slug": "nellore",
+  "name_en": "Nellore",
+  "name_te": "నెల్లూరు",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 14.4426,
+  "lng": 79.9865
+ },
+ {
+  "slug": "kurnool",
+  "name_en": "Kurnool",
+  "name_te": "కర్నూలు",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 15.8281,
+  "lng": 78.0373
+ },
+ {
+  "slug": "anantapur",
+  "name_en": "Anantapur",
+  "name_te": "అనంతపురం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 14.6819,
+  "lng": 77.6006
+ },
+ {
+  "slug": "kadapa",
+  "name_en": "Kadapa",
+  "name_te": "కడప",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 14.4673,
+  "lng": 78.8242
+ },
+ {
+  "slug": "kakinada",
+  "name_en": "Kakinada",
+  "name_te": "కాకినాడ",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 16.9891,
+  "lng": 82.2475
+ },
+ {
+  "slug": "eluru",
+  "name_en": "Eluru",
+  "name_te": "ఏలూరు",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 16.7107,
+  "lng": 81.0952
+ },
+ {
+  "slug": "ongole",
+  "name_en": "Ongole",
+  "name_te": "ఒంగోలు",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 15.5057,
+  "lng": 80.0499
+ },
+ {
+  "slug": "srikakulam",
+  "name_en": "Srikakulam",
+  "name_te": "శ్రీకాకుళం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 18.2949,
+  "lng": 83.8938
+ },
+ {
+  "slug": "vizianagaram",
+  "name_en": "Vizianagaram",
+  "name_te": "విజయనగరం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 18.1067,
+  "lng": 83.3956
+ },
+ {
+  "slug": "machilipatnam",
+  "name_en": "Machilipatnam",
+  "name_te": "మచిలీపట్నం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 16.1875,
+  "lng": 81.1389
+ },
+ {
+  "slug": "chittoor",
+  "name_en": "Chittoor",
+  "name_te": "చిత్తూరు",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 13.2172,
+  "lng": 79.1003
+ },
+ {
+  "slug": "nandyal",
+  "name_en": "Nandyal",
+  "name_te": "నంద్యాల",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 15.4786,
+  "lng": 78.4836
+ },
+ {
+  "slug": "bhimavaram",
+  "name_en": "Bhimavaram",
+  "name_te": "భీమవరం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "",
+  "lat": 16.5449,
+  "lng": 81.5212
+ },
+ {
+  "slug": "rajahmundry-urban",
+  "name_en": "Rajahmundry Urban",
+  "name_te": "రాజమహేంద్రవరం అర్బన్",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.0005,
+  "lng": 81.804
+ },
+ {
+  "slug": "rajahmundry-rural",
+  "name_en": "Rajahmundry Rural",
+  "name_te": "రాజమహేంద్రవరం రూరల్",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.06,
+  "lng": 81.79
+ },
+ {
+  "slug": "kadiam",
+  "name_en": "Kadiam",
+  "name_te": "కడియం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 16.9667,
+  "lng": 81.8333
+ },
+ {
+  "slug": "rajanagaram",
+  "name_en": "Rajanagaram",
+  "name_te": "రాజానగరం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.0667,
+  "lng": 81.85
+ },
+ {
+  "slug": "seethanagaram",
+  "name_en": "Seethanagaram",
+  "name_te": "సీతానగరం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.1,
+  "lng": 81.78
+ },
+ {
+  "slug": "korukonda",
+  "name_en": "Korukonda",
+  "name_te": "కోరుకొండ",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.07,
+  "lng": 81.93
+ },
+ {
+  "slug": "gokavaram",
+  "name_en": "Gokavaram",
+  "name_te": "గోకవరం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.25,
+  "lng": 81.95
+ },
+ {
+  "slug": "anaparthi",
+  "name_en": "Anaparthi",
+  "name_te": "అనపర్తి",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.0,
+  "lng": 82.07
+ },
+ {
+  "slug": "biccavolu",
+  "name_en": "Biccavolu",
+  "name_te": "బిక్కవోలు",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 16.97,
+  "lng": 82.0
+ },
+ {
+  "slug": "rangampeta",
+  "name_en": "Rangampeta",
+  "name_te": "రంగంపేట",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.06,
+  "lng": 82.09
+ },
+ {
+  "slug": "mandapeta",
+  "name_en": "Mandapeta",
+  "name_te": "మండపేట",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 16.8667,
+  "lng": 81.9333
+ },
+ {
+  "slug": "rayavaram",
+  "name_en": "Rayavaram",
+  "name_te": "రాయవరం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 16.83,
+  "lng": 82.02
+ },
+ {
+  "slug": "kapileswarapuram",
+  "name_en": "Kapileswarapuram",
+  "name_te": "కపిలేశ్వరపురం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 16.82,
+  "lng": 81.9
+ },
+ {
+  "slug": "kovvur",
+  "name_en": "Kovvur",
+  "name_te": "కొవ్వూరు",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.0167,
+  "lng": 81.7333
+ },
+ {
+  "slug": "chagallu",
+  "name_en": "Chagallu",
+  "name_te": "చాగల్లు",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 16.98,
+  "lng": 81.67
+ },
+ {
+  "slug": "tallapudi",
+  "name_en": "Tallapudi",
+  "name_te": "తాళ్లపూడి",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.07,
+  "lng": 81.68
+ },
+ {
+  "slug": "nidadavole",
+  "name_en": "Nidadavole",
+  "name_te": "నిడదవోలు",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 16.9167,
+  "lng": 81.6667
+ },
+ {
+  "slug": "undrajavaram",
+  "name_en": "Undrajavaram",
+  "name_te": "ఉండ్రాజవరం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 16.88,
+  "lng": 81.7
+ },
+ {
+  "slug": "peravali",
+  "name_en": "Peravali",
+  "name_te": "పెరవలి",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 16.8,
+  "lng": 81.72
+ },
+ {
+  "slug": "devarapalle",
+  "name_en": "Devarapalle",
+  "name_te": "దేవరపల్లి",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.09,
+  "lng": 81.58
+ },
+ {
+  "slug": "gopalapuram",
+  "name_en": "Gopalapuram",
+  "name_te": "గోపాలపురం",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.15,
+  "lng": 81.52
+ },
+ {
+  "slug": "nallajerla",
+  "name_en": "Nallajerla",
+  "name_te": "నల్లజర్ల",
+  "state_te": "ఆంధ్రప్రదేశ్",
+  "district_te": "తూర్పు గోదావరి జిల్లా",
+  "lat": 17.02,
+  "lng": 81.55
+ }
+]
