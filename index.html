@@ -1,10 +1,9 @@
 <!DOCTYPE html>
-<html lang="te">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>స్వచ్ఛంద సంస్థ హోమ్ పేజీ</title>
-<meta name="claude:search" content="A one-page Telugu-language website for a charity with a donation amount picker, what each gift provides, impact figures, an about section, transparency details and a contact block. Bright green and marigold, editable placeholder text in square brackets. Also called a nonprofit or NGO homepage in Telugu.">
+<title>Charity home page</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -104,57 +103,58 @@ footer b{font-family:var(--display);color:#fff;font-size:20px}
 .faq p{margin-top:8px;color:var(--muted)}
 header.top{position:relative}/*menu-css:end*/
 </style>
+<style>body,.btn,.search,.chip,.menu-btn{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}</style>
 </head>
 <body>
 
-<div class="note"><b>నమూనా పేజీ.</b> ఈ పేజీని ప్రచురించే ముందు <span class="ph">[చదరపు బ్రాకెట్లలో]</span> ఉన్న ప్రతి వాక్యాన్ని మీ సంస్థ అసలు వివరాలతో మార్చండి.</div>
+<div class="note"><b>Sample page.</b> Before publishing this page, replace every sentence <span class="ph">[in square brackets]</span> with your organisation's real details.</div>
 
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="#top"><i aria-hidden="true"></i><span data-f="name">[సంస్థ పేరు]</span></a>
-    <!--menu:start--><div class="menu"><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="మెనూ తెరవండి"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>మెనూ</span></button><div class="menu-panel" id="menu-panel"><a href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>హోమ్</span></a><a href="locations/index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>కేంద్రాలు</span></a><a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>మా గురించి</span></a><a href="#help"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg><span>సహాయం</span></a><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>సంప్రదించండి</span></a></div></div><!--menu:end-->
+    <a class="brand" href="#top"><i aria-hidden="true"></i><span data-f="name">[Organisation name]</span></a>
+    <!--menu:start--><div class="menu"><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button><div class="menu-panel" id="menu-panel"><a href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a><a href="locations/index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Centres</span></a><a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>About</span></a><a href="#help"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg><span>Help</span></a><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></div></div><!--menu:end-->
   </header>
-<!--banner:start--><div><img class="banner" src="assets/images/banner.svg" width="1200" height="340" alt=""></div><!--banner:end-->
+<!--banner:start--><div class="wrap"><img class="banner" src="assets/images/banner.svg" width="1200" height="340" alt=""></div><!--banner:end-->
 
   <section class="hero" id="top">
     <div>
-      <h1>సహాయం అవసరమైన <em>మరొక వ్యక్తిని</em> చేరుకోవడానికి మాకు తోడ్పడండి.</h1>
-      <p class="lead">[మీరు ఎవరికి, ఎక్కడ సహాయం చేస్తున్నారో ఒక వాక్యంలో రాయండి. ఉదాహరణకు: "మేము [ప్రాంతం]లోని కుటుంబాలకు [విద్య / ఆహారం / ఆరోగ్య సేవ] అందిస్తున్నాం."]</p>
+      <h1>Help us reach <em>one more person</em> who needs help.</h1>
+      <p class="lead">[Say in one sentence who you help and where. For example: "We provide [education / food / health services] to families in [area]."]</p>
     </div>
 
     <div class="give" id="give">
-      <h2>మాతో కలవండి</h2>
-      <p class="sub">మీరు సహాయం చేయగల మార్గాలు. మమ్మల్ని సంప్రదించండి, వివరాలు మేము చెబుతాం.</p>
+      <h2>Join us</h2>
+      <p class="sub">Ways you can help. Contact us and we will tell you the details.</p>
       <ul class="facts" style="margin-top:18px">
-        <li><span>స్వచ్ఛంద సేవ</span><span>[ఎలా చేరవచ్చు]</span></li>
-        <li><span>వస్తు సహాయం</span><span>[మీకు కావలసిన వస్తువులు]</span></li>
-        <li><span>విరాళం</span><span>[ఆఫ్‌లైన్ విరాళ వివరాలు, లేదా "మమ్మల్ని సంప్రదించండి"]</span></li>
+        <li><span>Volunteering</span><span>[How to join]</span></li>
+        <li><span>Donating goods</span><span>[Items you need]</span></li>
+        <li><span>Donation</span><span>[Offline donation details, or "Contact us"]</span></li>
       </ul>
-      <a class="btn" href="#about">మమ్మల్ని సంప్రదించండి</a>
+      <a class="btn" href="#about">Contact us</a>
     </div>
   </section>
 </div>
 
 <section class="band" id="impact-gifts">
   <div class="wrap">
-    <h2>మీరు ఎలా సహాయం చేయవచ్చు</h2>
-    <p class="intro">[ప్రజలు సహాయం చేయగల మార్గాలను, ప్రతి మార్గం వల్ల కలిగే ఫలితాన్ని సులభమైన మాటల్లో చెప్పండి.]</p>
+    <h2>How you can help</h2>
+    <p class="intro">[Describe the ways people can help and what each one achieves, in simple words.]</p>
     <div class="grid3">
-      <div class="card"><h3>[సహాయం చేసే మార్గం]</h3><p>[ఫలితాన్ని వివరించే ఒక వాక్యం.]</p></div>
-      <div class="card"><h3>[సహాయం చేసే మార్గం]</h3><p>[ఫలితాన్ని వివరించే ఒక వాక్యం.]</p></div>
-      <div class="card"><h3>[సహాయం చేసే మార్గం]</h3><p>[ఫలితాన్ని వివరించే ఒక వాక్యం.]</p></div>
+      <div class="card"><h3>[Way to help]</h3><p>[One sentence describing the result.]</p></div>
+      <div class="card"><h3>[Way to help]</h3><p>[One sentence describing the result.]</p></div>
+      <div class="card"><h3>[Way to help]</h3><p>[One sentence describing the result.]</p></div>
     </div>
   </div>
 </section>
 
 <section class="band stats" id="impact">
   <div class="wrap">
-    <h2>ఇప్పటివరకు మా ప్రభావం</h2>
-    <p class="intro">[మీ వార్షిక నివేదికలో రుజువు చేయగల అంకెలను మాత్రమే వాడండి.]</p>
+    <h2>Our impact so far</h2>
+    <p class="intro">[Use only figures you can back up in your annual report.]</p>
     <div class="grid3">
-      <div class="card"><div class="num">[00,000]</div><p>[సహాయం పొందిన వ్యక్తులు]</p></div>
-      <div class="card"><div class="num">[00]</div><p>[చేరుకున్న గ్రామాలు / సముదాయాలు]</p></div>
-      <div class="card"><div class="num">[0000]</div><p>[మేము ప్రారంభమైన సంవత్సరం]</p></div>
+      <div class="card"><div class="num">[00,000]</div><p>[People helped]</p></div>
+      <div class="card"><div class="num">[00]</div><p>[Villages / communities reached]</p></div>
+      <div class="card"><div class="num">[0000]</div><p>[Year we started]</p></div>
     </div>
   </div>
 </section>
@@ -162,60 +162,60 @@ header.top{position:relative}/*menu-css:end*/
 <section class="band" id="about">
   <div class="wrap two">
     <div>
-      <h2>మేము ఎవరం</h2>
-      <p>[మీ లక్ష్యం, మీ బృందం, మీరు దీన్ని ఎందుకు ప్రారంభించారో రెండు లేదా మూడు వాక్యాల్లో రాయండి. స్పష్టంగా, నిజాయితీగా ఉంచండి.]</p>
-      <p style="margin-top:14px;color:var(--muted)">[ఐచ్ఛికం: స్వచ్ఛంద సేవకులు ఎలా చేరవచ్చు, వారు ఏమి చేస్తారు.]</p>
+      <h2>Who we are</h2>
+      <p>[Write two or three sentences about your mission, your team and why you started. Keep it clear and honest.]</p>
+      <p style="margin-top:14px;color:var(--muted)">[Optional: how volunteers can join and what they do.]</p>
     </div>
     <div id="contact">
-      <h2>మమ్మల్ని సంప్రదించండి</h2>
+      <h2>Contact us</h2>
       <ul class="facts">
-        <li><span>ఈమెయిల్</span><a data-f="emailLink" href="#"><span data-f="email">[hello@yourcharity.org]</span></a></li>
-        <li><span>ఫోన్</span><span data-f="phone">[+91 00000 00000]</span></li>
-        <li><span>చిరునామా</span><span data-f="address">[వీధి, ఊరు / నగరం, రాష్ట్రం, పిన్ కోడ్]</span></li>
+        <li><span>Email</span><a data-f="emailLink" href="#"><span data-f="email">[hello@yourcharity.org]</span></a></li>
+        <li><span>Phone</span><span data-f="phone">[+91 00000 00000]</span></li>
+        <li><span>Address</span><span data-f="address">[Street, town / city, state, PIN code]</span></li>
       </ul>
     </div>
   </div>
 </section>
 
-<!--gallery:start--><section class="band" id="gallery"><div class="wrap"><h2>మా పనిలో కొన్ని క్షణాలు</h2><p class="intro">[మీ కార్యక్రమాల ఫోటోలు ఇక్కడ కనిపిస్తాయి.]</p><div class="gallery"><figure><img src="assets/images/photo-1.svg" width="800" height="600" loading="lazy" alt="[ఫోటోలో ఏముందో వివరించండి]"><figcaption>[ఫోటో వివరణ 1]</figcaption></figure><figure><img src="assets/images/photo-2.svg" width="800" height="600" loading="lazy" alt="[ఫోటోలో ఏముందో వివరించండి]"><figcaption>[ఫోటో వివరణ 2]</figcaption></figure><figure><img src="assets/images/photo-3.svg" width="800" height="600" loading="lazy" alt="[ఫోటోలో ఏముందో వివరించండి]"><figcaption>[ఫోటో వివరణ 3]</figcaption></figure><figure><img src="assets/images/photo-4.svg" width="800" height="600" loading="lazy" alt="[ఫోటోలో ఏముందో వివరించండి]"><figcaption>[ఫోటో వివరణ 4]</figcaption></figure><figure><img src="assets/images/photo-5.svg" width="800" height="600" loading="lazy" alt="[ఫోటోలో ఏముందో వివరించండి]"><figcaption>[ఫోటో వివరణ 5]</figcaption></figure><figure><img src="assets/images/photo-6.svg" width="800" height="600" loading="lazy" alt="[ఫోటోలో ఏముందో వివరించండి]"><figcaption>[ఫోటో వివరణ 6]</figcaption></figure></div></div></section><!--gallery:end-->
+<!--gallery:start--><section class="band" id="gallery"><div class="wrap"><h2>Moments from our work</h2><p class="intro">[Photos of your programmes will appear here.]</p><div class="gallery"><figure><img src="assets/images/photo-1.svg" width="800" height="600" loading="lazy" alt="[Describe what is in the photo]"><figcaption>[Photo caption 1]</figcaption></figure><figure><img src="assets/images/photo-2.svg" width="800" height="600" loading="lazy" alt="[Describe what is in the photo]"><figcaption>[Photo caption 2]</figcaption></figure><figure><img src="assets/images/photo-3.svg" width="800" height="600" loading="lazy" alt="[Describe what is in the photo]"><figcaption>[Photo caption 3]</figcaption></figure><figure><img src="assets/images/photo-4.svg" width="800" height="600" loading="lazy" alt="[Describe what is in the photo]"><figcaption>[Photo caption 4]</figcaption></figure><figure><img src="assets/images/photo-5.svg" width="800" height="600" loading="lazy" alt="[Describe what is in the photo]"><figcaption>[Photo caption 5]</figcaption></figure><figure><img src="assets/images/photo-6.svg" width="800" height="600" loading="lazy" alt="[Describe what is in the photo]"><figcaption>[Photo caption 6]</figcaption></figure></div></div></section><!--gallery:end-->
 <section class="band" id="trust">
   <div class="wrap">
-    <h2>డబ్బు ఎక్కడికి వెళ్తుంది</h2>
-    <p class="intro">దాతలు పత్రాలను చూసే హక్కు కలిగి ఉంటారు. మీ అసలు నమోదు వివరాలు, నివేదికలను ఇక్కడ చేర్చండి.</p>
+    <h2>Where the money goes</h2>
+    <p class="intro">Donors have the right to see the documents. Add your real registration details and reports here.</p>
     <ul class="facts" style="margin-top:28px;max-width:640px">
-      <li><span>నమోదు సంఖ్య</span><span>[ట్రస్ట్ / సొసైటీ / సెక్షన్ 8 సంఖ్య]</span></li>
-      <li><span>పన్ను మినహాయింపు (ఉదా. 80G)</span><span>[సంఖ్య, చెల్లుబాటు తేదీ]</span></li>
-      <li><span>వార్షిక నివేదిక</span><a href="reports/annual-report.pdf">PDF డౌన్‌లోడ్ చేయండి</a></li>
-      <li><span>ఆడిట్ చేసిన లెక్కలు</span><a href="reports/audited-accounts.pdf">PDF డౌన్‌లోడ్ చేయండి</a></li>
+      <li><span>Registration number</span><span>[Trust / Society / Section 8 number]</span></li>
+      <li><span>Tax exemption (e.g. 80G)</span><span>[Number, validity date]</span></li>
+      <li><span>Annual report</span><a href="reports/annual-report.pdf">Download PDF</a></li>
+      <li><span>Audited accounts</span><a href="reports/audited-accounts.pdf">Download PDF</a></li>
     </ul>
   </div>
 </section>
 
 <!--help:start--><section class="band" id="help">
   <div class="wrap">
-    <h2>సహాయం</h2>
-    <p class="intro">తరచుగా అడిగే ప్రశ్నలు. మీ సందేహం ఇక్కడ లేకపోతే మమ్మల్ని సంప్రదించండి.</p>
+    <h2>Help</h2>
+    <p class="intro">Frequently asked questions. If your question is not here, contact us.</p>
     <div class="faq">
-      <details><summary>నాకు దగ్గరలోని కేంద్రాన్ని ఎలా కనుగొనాలి?</summary><p>మెనూలో "కేంద్రాలు" తెరిచి, మీ ఊరి లేదా జిల్లా పేరు వెతకండి. ప్రతి కేంద్రం పేజీలో మ్యాప్ ఉంటుంది.</p></details>
-      <details><summary>ఎవరిని సంప్రదించాలి?</summary><p>"మమ్మల్ని సంప్రదించండి" భాగంలోని ఈమెయిల్, ఫోన్ వివరాలను వాడండి.</p></details>
-      <details><summary>[మీ సేవలను ఎలా పొందవచ్చు?]</summary><p>[సమాధానం రాయండి.]</p></details>
-      <details><summary>[స్వచ్ఛంద సేవకుడిగా ఎలా చేరాలి?]</summary><p>[సమాధానం రాయండి.]</p></details>
+      <details><summary>How do I find the centre nearest to me?</summary><p>Open "Centres" in the menu and search for your town or district. Each centre has a map.</p></details>
+      <details><summary>Who should I contact?</summary><p>Use the email and phone details in the "Contact us" section.</p></details>
+      <details><summary>[How can I use your services?]</summary><p>[Write the answer.]</p></details>
+      <details><summary>[How do I join as a volunteer?]</summary><p>[Write the answer.]</p></details>
     </div>
   </div>
 </section><!--help:end-->
 
 <footer>
   <div class="wrap">
-    <div><b data-f="name">[సంస్థ పేరు]</b><p style="margin-top:6px">© <span id="yr"></span> అన్ని హక్కులు ప్రత్యేకించబడ్డాయి.</p></div>
-    <div><p>[గోప్యతా విధానం లింక్]</p></div>
+    <div><b data-f="name">[Organisation name]</b><p style="margin-top:6px">© <span id="yr"></span> All rights reserved.</p></div>
+    <div><p>[Privacy policy link]</p></div>
   </div>
 </footer>
 
 <script>
-/* ఈ రెండు విలువలను మార్చి, మళ్ళీ అప్‌లోడ్ చేయండి. */
+/* Change these two values, then upload again. */
 const CONFIG = {
-  name: "",   // ఉదా. "ఆశ ఫౌండేషన్"
-  email: ""   // ఉదా. "hello@yourcharity.org"
+  name: "",   // e.g. "Asha Foundation"
+  email: ""   // e.g. "hello@yourcharity.org"
 };
 
 (function(){
